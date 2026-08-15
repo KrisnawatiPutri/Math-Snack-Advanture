@@ -1,0 +1,40 @@
+PANDUAN HOSTING MATH SNAKE ADVENTURE V5
+=======================================
+
+SYARAT HOSTING
+- HTTPS aktif.
+- Hosting static website biasa sudah cukup.
+- Semua file dan folder harus diunggah dengan struktur yang sama.
+- Jangan hanya mengunggah index.html.
+
+CARA UMUM
+1. Ekstrak Math_Snake_Adventure_PWA_v5.zip.
+2. Upload seluruh isi folder ke root website/domain/subdomain.
+3. Pastikan URL index.html dapat dibuka melalui HTTPS.
+4. Buka URL dari HP/laptop.
+5. Tekan tombol Instal Aplikasi pada game.
+
+CONTOH STRUKTUR DI SERVER
+/
+  index.html
+  manifest.webmanifest
+  sw.js
+  /icons
+    icon-192.png
+    icon-512.png
+    icon-maskable-512.png
+    apple-touch-icon.png
+    favicon.png
+
+PENGUJIAN SETELAH HOSTING
+- Halaman tampil tanpa error.
+- Ikon aplikasi muncul.
+- Tombol instal aktif pada browser yang mendukung.
+- Setelah instal, aplikasi terbuka tanpa address bar.
+- Matikan internet dan buka ulang aplikasi untuk menguji cache offline.
+
+CATATAN iPHONE / iPAD
+Instalasi dilakukan dari menu Bagikan lalu Tambah ke Layar Utama. Aktifkan opsi Buka sebagai App Web bila tersedia.
+
+CATATAN FILE://
+Jika index.html dibuka langsung dari folder komputer, service worker dan instalasi PWA tidak aktif. Hal ini normal. Gunakan hosting HTTPS atau localhost untuk pengujian.

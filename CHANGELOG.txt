@@ -1,0 +1,10 @@
+Math Snake Adventure V5 PWA
+- Mengubah game menjadi Progressive Web App installable.
+- Menambahkan manifest aplikasi.
+- Menambahkan service worker dan cache offline.
+- Menambahkan ikon aplikasi ukuran 192, 512, maskable, Apple Touch Icon, dan favicon.
+- Menambahkan tombol Instal Aplikasi pada topbar.
+- Menambahkan panduan instalasi Android, laptop/PC, dan iPhone/iPad di dalam aplikasi.
+- Menambahkan deteksi mode standalone dan status instalasi.
+- Menambahkan panduan rotasi layar ke landscape pada HP.
+- Mempertahankan fitur V4.1: pemilihan nama/karakter kelompok, bank soal luas, narasi Bahasa Indonesia, cheering/confetti, dan reaksi jawaban salah.
